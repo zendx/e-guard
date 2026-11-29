@@ -26,6 +26,8 @@ from typing import Dict, List, Optional
 import requests
 from bs4 import BeautifulSoup
 
+import utils.transport
+import utils.session
 BASE_URL = "https://trends24.in"
 DEFAULT_COUNTRIES = ["USA", "UK", "Canada", "India", "Nigeria"]
 DEFAULT_OUTPUT = "data/trends_by_country.json"
